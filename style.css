@@ -1,0 +1,99 @@
+/* إعداد عام */
+body {
+    font-family: "Tajawal", sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+  }
+  
+  /* الحاوية الرئيسية */
+  .cv-container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  
+  /* الرأس */
+  header {
+    background: linear-gradient(135deg, #ffb300, #ff8c00);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+  
+  header .job-title {
+    font-weight: 600;
+    margin: 10px 0 5px;
+  }
+  
+  section {
+    padding: 25px 30px;
+    border-bottom: 2px solid #fff3d6;
+  }
+  
+  section:last-child {
+    border-bottom: none;
+  }
+  
+  h2 {
+    color: #ff8c00;
+    border-bottom: 2px solid #ffb300;
+    display: inline-block;
+    margin-bottom: 15px;
+    padding-bottom: 3px;
+  }
+  
+  /* تنسيق الجداول */
+  .cv-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  .cv-table th {
+    background-color: #fff3d6;
+    color: #444;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 2px solid #ffcc66;
+  }
+  
+  .cv-table td {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #ffe8b3;
+  }
+  
+  .cv-table tr:hover {
+    background-color: #fff6e5;
+    transition: 0.2s;
+  }
+  
+  /* اهتمامات */
+  .interests td {
+    background-color: #fff3d6;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 12px;
+    font-weight: bold;
+    color: #d97a00;
+  }
+  
+  /* تأثيرات خفيفة */
+  section:hover {
+    background-color: #fffdf7;
+    transition: background 0.3s;
+  }
+  
